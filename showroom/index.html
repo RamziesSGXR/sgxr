@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SGXR showroom</title>
+<meta name="description" content="A small WebXR space. Everything is a line drawing until you look through the glasses. Works in VR, in AR and on a normal screen.">
+<meta name="theme-color" content="#dce6e3">
+<link rel="canonical" href="https://sgxr.dev/showroom/">
+<link rel="icon" href="../img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/site.css">
+<style>
+html,body{height:100%;overflow:hidden}
+canvas{position:fixed;inset:0;display:block;touch-action:none}
+.top{position:relative;pointer-events:none}.top a{pointer-events:auto}
+.hud{position:fixed;left:0;right:0;bottom:0;z-index:3;padding:16px var(--gut) max(18px,env(safe-area-inset-bottom));display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;pointer-events:none}
+.hud>*{pointer-events:auto}
+.hud p{background:var(--film);padding:8px 14px;border-radius:8px;max-width:34ch;font-size:1rem;line-height:1.4}
+.hud .btn:not(.main){background:var(--film)}.hud .btn:not(.main):hover{background:var(--ink)}
+[hidden]{display:none!important}
+.worn .top{color:#fff}
+</style>
+<script type="module" src="../js/showroom.js"></script>
+</head>
+<body>
+<header class="top"><a href="../" aria-label="SGXR home"><span class="mark"></span></a><nav aria-label="Main"><a href="../">Back to the site</a></nav></header>
+<main class="hud">
+  <h1 class="skip">SGXR showroom</h1>
+  <p id="note" role="status">Loading the showroom…</p>
+  <div class="row"><button class="btn" id="wear" aria-pressed="false" hidden>Put them on</button><button class="btn main" id="vr" hidden>Enter VR</button><button class="btn main" id="ar" hidden>Enter AR</button></div>
+</main>
+</body>
+</html>
