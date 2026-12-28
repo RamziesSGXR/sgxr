@@ -8,7 +8,7 @@ specs.innerHTML = svg();
 const tokens = LENSES.join(' ').split(' ');
 const lens = { x: 210, y: 122 };            // middle of the left lens, in logo units
 const now = { x: 0, y: 0, s: 1, r: 0 };
-const SPOT = { castle: [-.24, .46], booth: [0, .6], stage: [-.24, .64] }; // where the glasses rest: x in glasses widths from the middle, y as a share of the height
+const SPOT = { castle: [-.24, .42], booth: [-.23, .66] }; // where the glasses rest: x in glasses widths from the middle, y as a share of the height
 let view = 'castle', aim = null, worn = false, box, running = false, last = 0;
 
 const size = () => Math.min(box.width * .86, 840, box.height * 2) / W;

@@ -132,8 +132,8 @@ function sign(title, sub, url) {
 
 function furnish() {
   const R = 3.5, spots = [
-    [castle(), 0, 1.45, 'Christopher Cant Art Gallery', 'In the works', '', .62, 1.0],
-    [booth(), 72, 0, 'Just a Booth', 'In the works', '', 2.72, .2],
+    [castle(), 0, 1.45, 'Christopher Cant Art Gallery', 'Open in VRChat', 'https://vrchat.com/home/world/wrld_7eec370d-1c57-45f8-9c5a-65849adb8af0', .62, 1.0],
+    [booth(), 72, 0, 'Just a Booth', 'Open in VRChat', 'https://vrchat.com/home/world/wrld_aa6174c5-46db-493a-8589-fea2e28c9f8d', 2.72, .2],
     [stage(), -72, 0, 'Hazey Hub', 'In the works', '', 3, .2],
   ];
   for (const [obj, deg, y, title, sub, url, sy, sz] of spots) {
